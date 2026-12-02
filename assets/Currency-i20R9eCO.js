@@ -1,0 +1,1 @@
+import{bI as r,bJ as s,bK as t}from"./main-CWRnXwwU.js";const c=async()=>{const e=await r();return await s({method:"GET",endpoint:t.Currency.GetAddChargeCurrencies,baseURL:e})},i=async e=>{const n=await r();return await s({method:"POST",endpoint:`${t.Currency.Convert}`,baseURL:n,data:e})};export{i as c,c as g};
